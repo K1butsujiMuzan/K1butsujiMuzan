@@ -21,6 +21,8 @@
 </div>
 <div>
     <a href="https://en.wikipedia.org/wiki/Markdown" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/markdown-dark.svg" width="50" height="50" alt="markdown" /></a>
+    <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/PostgreSQL-Dark.svg" width="50" height="50" alt="markdown" /></a>
+    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MySQL-Dark.svg" width="50" height="50" alt="markdown" /></a>
 </div>
 </Div>
 
