@@ -1,65 +1,78 @@
-# My Skills
+# K1butsuji Muzan — Максим Шишкин
 
-## Frontend Core & Styling
-<div>
-    <div>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/html.svg" width="50" height="50" alt="html" /></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CSS.svg" width="50" height="50" alt="css" /></a>
-        <a href="https://sass-lang.com/documentation/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/sass.svg" width="50" height="50" alt="sass" /></a>
-        <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/tailwindcss-dark.svg" width="50" height="50" alt="tailwindcss" /></a>
-    </div>
-</div>
+![K1butsuji Muzan — Максим Шишкин](/assets/images/banner.webp)
 
-## Languages & Frameworks
-<div>
-    <div>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/javascript.svg" width="50" height="50" alt="javascript" /></a>
-    <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/typescript.svg" width="50" height="50" alt="typescript" /></a>
-    <a href="https://react.dev/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/react-dark.svg" width="50" height="50" alt="react" /></a>
-    <a href="https://nextjs.org/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/nextjs-dark.svg" width="50" height="50" alt="next" /></a> 
-    <a href="https://vite.dev/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/vite-dark.svg" width="50" height="50" alt="vite" /></a>  
-</div>
-<div>
-    <a href="https://en.wikipedia.org/wiki/Markdown" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/markdown-dark.svg" width="50" height="50" alt="markdown" /></a>
-    <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/PostgreSQL-Dark.svg" width="50" height="50" alt="markdown" /></a>
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MySQL-Dark.svg" width="50" height="50" alt="markdown" /></a>
-</div>
-</Div>
+## 👨‍💻 Обо мне
 
-## Package Managers
-<div>
-   <div>
-        <a href="https://www.npmjs.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/npm-dark.svg" width="50" height="50" alt="npm" /></a>
-        <a href="https://yarnpkg.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/yarn-dark.svg" width="50" height="50" alt="yarn" /></a>
-        <a href="https://bun.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/bun-dark.svg" width="50" height="50" alt="bun" /></a>
-   </div>
-</div>
+Меня зовут Максим Шишкин. Я frontend-инженер из Калининграда.  
+Занимаюсь frontend-разработкой 2,5 года и backend-разработкой около года. Имею 8 месяцев коммерческого опыта.  
 
-## Testing
-<div>
-    <div>
-        <a href="https://vitest.dev/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/vitest-dark.svg" width="50" height="50" alt="npm" /></a>
-        <a href="https://testing-library.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/testinglibrary-dark.svg" width="50" height="50" alt="yarn" /></a>
-    </div>
-</div>
+## 🛠️ Мой стек и навыки
+- HTML (HTML5), JSX
+- CSS (CSS3), Sass (SCSS), Tailwind CSS
+- JavaScript (ES6+, OOP), TypeScript
+- Vite, React, Next.js
+- Zustand, TanStack Query (React Query), React Hook Form, React Router, Zod
+- Prettier, ESLint, Stylelint
+- Wails
+- Vitest, React Testing Library
+- **Bun**, npm, Yarn
+- BEM, Feature-Sliced Design (FSD), Accessibility, REST API, SEO (Metadata, robots.txt, sitemap.xml, Web App Manifest, JSON-LD), UI/UX
+- Node.js, Next.js Route Handlers, Prisma ORM, Better Auth
+- SQL, PostgreSQL, MySQL
+- Git, GitHub
+- **WebStorm**, Visual Studio Code, Zed, DBeaver, pgAdmin, MySQL Workbench, Postman
 
-## Tools & Libraries
-<div>
+## 📬 Как со мной связаться / где меня посмотреть
+
+- <div><img src="assets/icons/socials/telegram.svg" width="10" height="10" /><a href="https://t.me/K1butsujiMuzan" target="_blank" rel="noopener noreferrer">Telegram</a></div>
+- <div><img src="assets/icons/socials/vk.svg" width="10" height="10" /><a href="https://vk.ru/k1butsujimuzan" target="_blank" rel="noopener noreferrer">VK</a></div>
+- <div><img src="assets/icons/socials/youtube.svg" width="10" height="10" /><a href="https://www.youtube.com/@K1butsujiMuzan" target="_blank" rel="noopener noreferrer">YouTube</a></div>
+- <div><img src="assets/icons/socials/browser.svg" width="10" height="10" /><span>Личный сайт (в разработке)</span></div>
+
+
+## 💼 Чем занимаюсь в данный момент
+
+- Разрабатываю административное приложение для мебельной компании [«Мастерская Комфорта»](https://mk-39.ru/). Занимаюсь развитием и техническим сопровождением сайта компании: разработкой новых функциональных модулей и SEO-оптимизацией.
+- Готовлю образовательный видеокурс по HTML5 для начинающих.
+- Выполняю коммерческие проекты на фрилансе.
+
+## 🏆 Участие в хакатонах и стажировках
+
+### III Всероссийский конкурс «Моя профессия — ИТ»
+
+- Второе место на региональном этапе.
+- Участие в окружном финале.
+- Участие в гранд-финале в треке «Специалисты».
+
+### Стажировка в ООО «Йогурт Студио»
+
+- Успешно прошёл стажировку для победителей и призёров регионального этапа конкурса «Моя профессия — ИТ» 2025. Период стажировки: 5 марта — 22 мая 2026 года.
+
+<details>
+  <summary>Посмотреть дипломы и сертификаты</summary>
     <div>
-        <a href="https://zustand-demo.pmnd.rs/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/zustand-dark.svg" width="50" height="50" alt="zustand" /></a>
-        <a href="https://tanstack.com/query/latest" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/reactquery-dark.svg" width="50" height="50" alt="tanstack-query" /></a>
-        <a href="https://git-scm.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/git-dark.svg" width="50" height="50" alt="git" /></a>
-        <a href="https://github.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/github-dark.svg" width="50" height="50" alt="github" /></a>
-        <a href="https://reactrouter.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/reactrouter-dark.svg" width="50" height="50" alt="react-router"/></a>
-    </div>
-    <div>
-        <a href="https://www.prisma.io/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/prisma.svg" width="50" height="50" alt="prisma-orm" /></a>
-        <a href="https://eslint.org/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/eslint-dark.svg" width="50" height="50" alt="eslint" /></a>
-        <a href="https://stylelint.io/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/stylelint-dark.svg" width="50" height="50" alt="prisma-orm" /></a>
-        <a href="https://prettier.io/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/prettier-dark.svg" width="50" height="50" alt="prettier" /></a>
-         <a href="https://wails.io/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/wails-dark.svg" width="50" height="50" alt="wails" /></a>
+        <img width="248" height="350" alt="Второе место на региональном этапе III Всеросийского конкурса 'Моя профессия - ИТ'." src="/assets/images/second-place-regional-stage.webp" />
+        <img width="248" height="350" alt="Шишкин Максим Михайлович, команда 'Code by Coffee', принял участие в окружном финале III Всеросийского конкурса 'Моя профессия - ИТ'." src="/assets/images/district-stage.webp" />
+        <img width="248" height="350" alt="Шишкин Максим Михайлович, команда 'Code by Coffee', принял участие в региональном этапе III Всеросийского конкурса 'Моя профессия - ИТ'." src="/assets/images/regional-stage.webp" />
     </div>
     <div>
-        <a href="https://better-auth.com/" target="_blank" rel="noreferrer" style="margin-right: 8px;"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/betterauth-dark.svg" width="50" height="50" alt="better-auth" /></a>
+        <img width="372" height="263" alt="Шишкин Максим Михайлович принял участие в Гранд-финале III Всероссийского конкурса 'Моя профессия - ИТ' в треке 'Специалисты'." src="/assets/images/grand-final-stage.webp" />
+        <img width="372" height="263" alt="Шишкин Максим Михайлович успешно прошёл стажировку для победителей и призёров регионального этапа III Всеросийского конкурса 'Моя профессия - ИТ' 2025 в компании ООО 'Йогурт Студио' в период с 05 марта по 22 мая 2026 года." src="/assets/images/internship.webp" />
     </div>
-</div>
+</details>
+
+## 📚 Планы развития
+
+- Углублённое изучение SQL, PostgreSQL и MySQL.
+- NestJS и углублённое изучение Node.js.
+- Мобильная разработка на React Native.
+- Разработка на WordPress и 1С-Битрикс.
+- Изучение Minista.
+- Разработка собственного пакета для быстрого создания и настройки проектов.
+
+## 🎯 Интересные факты обо мне
+- Изучаю японский язык: знаю несколько сотен слов, хирагану, катакану и несколько кандзи.
+- Посещал художественную школу.
+- Три года обучался в школе английского языка.
+- Люблю классическую музыку.
