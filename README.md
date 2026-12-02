@@ -52,7 +52,8 @@
     <img src="assets/icons/skills/bun.svg" width="36" height="36" alt="Bun" title="Bun" />
     <img src="assets/icons/skills/npm.svg" width="36" height="36" alt="npm" title="npm" />
     <img src="assets/icons/skills/yarn.svg" width="36" height="36" alt="Yarn" title="Yarn" />
-    <img src="assets/icons/skills/bem.svg" width="36" height="36" alt="BEM" title="BEM" />
+    <img src="assets/icons/skills/bem-light.svg#gh-light-mode-only" width="36" height="36" alt="BEM" title="BEM" />
+    <img src="assets/icons/skills/bem-dark.svg#gh-dark-mode-only" width="36" height="36" alt="BEM" title="BEM" />
     <img src="assets/icons/skills/fsd.svg" width="36" height="36" alt="Feature-Sliced Design" title="Feature-Sliced Design" />
     <img src="assets/icons/skills/accessibility.svg" width="36" height="36" alt="Accessibility" title="Accessibility" />
     <img src="assets/icons/skills/rest-api.svg" width="36" height="36" alt="REST API" title="REST API" />
