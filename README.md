@@ -28,9 +28,12 @@
 - **WezTerm**
 
 <div>
-    <img src="assets/icons/skills/html.svg" width="36" height="36" alt="HTML5" title="HTML5" />
-    <img src="assets/icons/skills/jsx.svg" width="36" height="36" alt="JSX" title="JSX" />
-    <img src="assets/icons/skills/css.svg" width="36" height="36" alt="CSS3" title="CSS3" />
+    <img src="assets/icons/skills/html-light.svg#gh-light-mode-only" width="36" height="36" alt="HTML5" title="HTML5" />
+    <img src="assets/icons/skills/html-dark.svg#gh-dark-mode-only" width="36" height="36" alt="HTML5" title="HTML5" />
+    <img src="assets/icons/skills/jsx-light.svg#gh-light-mode-only" width="36" height="36" alt="JSX" title="JSX" />
+    <img src="assets/icons/skills/jsx-dark.svg#gh-dark-mode-only" width="36" height="36" alt="JSX" title="JSX" />
+    <img src="assets/icons/skills/css-light.svg#gh-light-mode-only" width="36" height="36" alt="CSS3" title="CSS3" />
+    <img src="assets/icons/skills/css-dark.svg#gh-dark-mode-only" width="36" height="36" alt="CSS3" title="CSS3" />
     <img src="assets/icons/skills/scss.svg" width="36" height="36" alt="SCSS" title="SCSS" />
     <img src="assets/icons/skills/tailwind-css.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" />
     <img src="assets/icons/skills/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript" />
@@ -45,7 +48,8 @@
     <img src="assets/icons/skills/zod.svg" width="36" height="36" alt="Zod" title="Zod" />
     <img src="assets/icons/skills/prettier.svg" width="36" height="36" alt="Prettier" title="Prettier" />
     <img src="assets/icons/skills/eslint.svg" width="36" height="36" alt="ESLint" title="ESLint" />
-    <img src="assets/icons/skills/stylelint.svg" width="36" height="36" alt="Stylelint" title="Stylelint" />
+    <img src="assets/icons/skills/stylelint-light.svg#gh-light-mode-only" width="36" height="36" alt="Stylelint" title="Stylelint" />
+    <img src="assets/icons/skills/stylelint-dark.svg#gh-dark-mode-only" width="36" height="36" alt="Stylelint" title="Stylelint" />
     <img src="assets/icons/skills/wails.svg" width="36" height="36" alt="Wails" title="Wails" />
     <img src="assets/icons/skills/vitest.svg" width="36" height="36" alt="Vitest" title="Vitest" />
     <img src="assets/icons/skills/react-testing-library.svg" width="36" height="36" alt="React Testing Library" title="React Testing Library" />
@@ -55,12 +59,17 @@
     <img src="assets/icons/skills/bem-light.svg#gh-light-mode-only" width="36" height="36" alt="BEM" title="BEM" />
     <img src="assets/icons/skills/bem-dark.svg#gh-dark-mode-only" width="36" height="36" alt="BEM" title="BEM" />
     <img src="assets/icons/skills/fsd.svg" width="36" height="36" alt="Feature-Sliced Design" title="Feature-Sliced Design" />
-    <img src="assets/icons/skills/accessibility.svg" width="36" height="36" alt="Accessibility" title="Accessibility" />
-    <img src="assets/icons/skills/rest-api.svg" width="36" height="36" alt="REST API" title="REST API" />
-    <img src="assets/icons/skills/seo.svg" width="36" height="36" alt="SEO" title="SEO" />
-    <img src="assets/icons/skills/ui-ux.svg" width="36" height="36" alt="UI/UX" title="UI/UX" />
+    <img src="assets/icons/skills/accessibility-light.svg#gh-light-mode-only" width="36" height="36" alt="Accessibility" title="Accessibility" />
+    <img src="assets/icons/skills/accessibility-dark.svg#gh-dark-mode-only" width="36" height="36" alt="Accessibility" title="Accessibility" />
+    <img src="assets/icons/skills/rest-api-light.svg#gh-light-mode-only" width="36" height="36" alt="REST API" title="REST API" />
+    <img src="assets/icons/skills/rest-api-dark.svg#gh-dark-mode-only" width="36" height="36" alt="REST API" title="REST API" />
+    <img src="assets/icons/skills/seo-light.svg#gh-light-mode-only" width="36" height="36" alt="SEO" title="SEO" />
+    <img src="assets/icons/skills/seo-dark.svg#gh-dark-mode-only" width="36" height="36" alt="SEO" title="SEO" />
+    <img src="assets/icons/skills/ui-ux-light.svg#gh-light-mode-only" width="36" height="36" alt="UI/UX" title="UI/UX" />
+    <img src="assets/icons/skills/ui-ux-dark.svg#gh-dark-mode-only" width="36" height="36" alt="UI/UX" title="UI/UX" />
     <img src="assets/icons/skills/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js" />
-    <img src="assets/icons/skills/prisma-orm.svg" width="36" height="36" alt="Prisma ORM" title="Prisma ORM" />
+    <img src="assets/icons/skills/prisma-orm-light.svg#gh-light-mode-only" width="36" height="36" alt="Prisma ORM" title="Prisma ORM" />
+    <img src="assets/icons/skills/prisma-orm-dark.svg#gh-dark-mode-only" width="36" height="36" alt="Prisma ORM" title="Prisma ORM" />
     <img src="assets/icons/skills/better-auth.svg" width="36" height="36" alt="Better Auth" title="Better Auth" />
     <img src="assets/icons/skills/sql.svg" width="36" height="36" alt="SQL" title="SQL" />
     <img src="assets/icons/skills/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />
@@ -69,7 +78,8 @@
     <img src="assets/icons/skills/github.svg" width="36" height="36" alt="GitHub" title="GitHub" />
     <img src="assets/icons/skills/webstorm.svg" width="36" height="36" alt="WebStorm" title="WebStorm" />
     <img src="assets/icons/skills/visual-studio-code.svg" width="36" height="36" alt="Visual Studio Code" title="Visual Studio Code" />
-    <img src="assets/icons/skills/zed.svg" width="36" height="36" alt="Zed" title="Zed" />
+    <img src="assets/icons/skills/zed-light.svg#gh-light-mode-only" width="36" height="36" alt="Zed" title="Zed" />
+    <img src="assets/icons/skills/zed-dark.svg#gh-dark-mode-only" width="36" height="36" alt="Zed" title="Zed" />
     <img src="assets/icons/skills/dbeaver.svg" width="36" height="36" alt="DBeaver" title="DBeaver" />
     <img src="assets/icons/skills/postman.svg" width="36" height="36" alt="Postman" title="Postman" />
     <img src="assets/icons/skills/wezterm.svg" width="36" height="36" alt="WezTerm" title="WezTerm" />

@@ -7,7 +7,16 @@
     <list default="true" id="8ffddcb8-e46f-4b8a-b188-34ff7442717c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/icons/skills/bem.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/bem-dark.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/accessibility.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/accessibility-light.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/css.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/css-light.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/html.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/html-light.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/jsx.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/jsx-dark.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/prisma-orm.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/prisma-orm-light.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/rest-api.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/rest-api-dark.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/seo.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/seo-dark.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/stylelint.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/stylelint-light.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/ui-ux.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/ui-ux-dark.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icons/skills/zed.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/skills/zed-dark.svg" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,7 +78,7 @@
       <workItem from="1795805456403" duration="14711000" />
       <workItem from="1795952397738" duration="1710000" />
       <workItem from="1796165382266" duration="1867000" />
-      <workItem from="1796207555051" duration="5303000" />
+      <workItem from="1796207555051" duration="7274000" />
     </task>
     <servers />
   </component>
